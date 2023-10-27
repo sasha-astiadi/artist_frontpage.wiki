@@ -24,6 +24,7 @@ In this wiki, you'll find detailed information on how to get started with the Ar
 5. [Contact Form](contact-form.md) - Set up the contact form to connect with your audience.
 6. [License](license.md) - Understand the open-source licensing of this template.
 7. [Support and Issues](support.md) - Find assistance and report issues.
+8. [Frontpage Example: sashatigresa.bio](example.md) - Sasha Tigresa's Artist Frontpage built using this template.
 
 Feel free to navigate through the sections to discover everything you need to create a stunning portfolio website with the Artist Frontpage template. If you have questions or encounter any issues, we're here to help! Explore the template, let your creativity flow, and captivate your visitors with your artistic talent.
 
