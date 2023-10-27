@@ -19,6 +19,7 @@ In this wiki, you'll find detailed information on how to get started with the Ar
 1. [Features](features.md) - Explore the key features of the template.
 2. [Usage](usage.md) - Learn how to use the template effectively.
 3. [Customization](customization.md) - Dive into customizing the template to make it your own.
+4. [Your Main Page HTML Explained](mainpage.md) - A Crash Course on how to edit the main page.
 4. [Gallery](gallery.md) - Showcase your artwork and projects in the gallery section.
 5. [Contact Form](contact-form.md) - Set up the contact form to connect with your audience.
 6. [License](license.md) - Understand the open-source licensing of this template.
